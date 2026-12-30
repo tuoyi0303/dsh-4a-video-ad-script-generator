@@ -1,0 +1,57 @@
+{
+  "name": "@tuoyi0303/4a-video-ad-script-generator",
+  "version": "1.0.0",
+  "description": "Adds the Video Ad Script Generator skill to DeepSeek Harness: a 4A-style workflow from brief to creative direction, asset reference images, storyboard and shot-by-shot AI video prompts.",
+  
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tuoyi0303/dsh-4a-video-ad-script-generator.git"
+  },
+  "homepage": "https://github.com/tuoyi0303/dsh-4a-video-ad-script-generator#readme",
+
+"type": "module",
+  "license": "MIT",
+  "author": "焦亮 <cp_writer@foxmail.com>",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "skill",
+    "video-advertising",
+    "ad-script",
+    "storyboard",
+    "ai-video"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "scripts",
+    "market"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "scripts": {
+    "sync-skill": "node scripts/sync-skill.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

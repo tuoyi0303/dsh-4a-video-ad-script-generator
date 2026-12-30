@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Video ad script generator",
+    "description": "Adds the Video Ad Script Generator skill to sessions that load skills. It turns a short product or brand request into a brief, a strategy-led creative route, an asset reference image pack with usage map and image prompts, a storyboard, shot-by-shot AI video prompts, and a review checklist. Ask for a \"video ad script\" or \"TVC storyboard\" to trigger it. It only writes scripts and prompts: it does not generate images or video itself, access the network, or guarantee ad approval."
+  }
+}

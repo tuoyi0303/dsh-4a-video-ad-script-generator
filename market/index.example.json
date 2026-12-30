@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Your Plugin Index",
+    "zh": "你的插件索引"
+  },
+  "description": {
+    "en": "A small curated index of DeepSeek Harness plugins.",
+    "zh": "一个小型 DeepSeek Harness 插件索引。"
+  },
+  "metadata": {
+    "categories": {
+      "creative": {
+        "title": {
+          "en": "Creative",
+          "zh": "创意创作"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@your-scope/dsh-video-ad-script-generator",
+      "title": {
+        "en": "Video Ad Script Generator",
+        "zh": "视频广告脚本生成"
+      },
+      "description": {
+        "en": "Adds the Video Ad Script Generator skill: brief, creative direction, asset reference image prompts, storyboard, shot prompts and review for video ads.",
+        "zh": "添加「视频广告脚本生成」skill：Brief、创意方向、资产参考图 Prompt、故事板分镜、逐镜视频 Prompt 与审片自检。"
+      },
+      "author": "Your Name",
+      "icon": "icon.svg",
+      "homepage": "https://github.com/your-name/dsh-video-ad-script-generator",
+      "repository": {
+        "url": "https://github.com/your-name/dsh-video-ad-script-generator"
+      },
+      "metadata": {
+        "category": "creative",
+        "keywords": [
+          "video ads",
+          "advertising script",
+          "storyboard",
+          "AI video",
+          "creative brief"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1767225600,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}

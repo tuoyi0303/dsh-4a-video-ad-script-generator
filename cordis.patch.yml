@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-video-ad-script-generator
+      name: '@tuoyi0303/4a-video-ad-script-generator'
+      config: {}
